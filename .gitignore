@@ -1,0 +1,21 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+.ipynb_checkpoints/
+# Restricted competition inputs and generated outputs
+/26-fall-stat-3612-group-project/
+/data/
+/results/validation/*
+!/results/validation/.gitkeep
+/results/submissions/*
+!/results/submissions/.gitkeep
+*.parquet
+*.csv
+*.cbm
+*.pkl
+*.joblib
+*.npz
